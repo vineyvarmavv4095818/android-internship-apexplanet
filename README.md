@@ -35,7 +35,7 @@ Steps I followed:
 **Concepts used:** Activity, XML Layout, Button, TextView, Click Listener
 
 **Screenshot:**
-![App 1](screenshots/app1.png)
+![Grocery App](screenshots/grocery1.png)
 
 ### 2. [App 2 Name]
 **Description:** A student attendance calculator that takes total classes and attended classes as input, calculates the attendance percentage, and shows whether the student is eligible based on the 75% attendance criteria.
