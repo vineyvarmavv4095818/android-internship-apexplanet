@@ -1,5 +1,3 @@
-# android-internship-apexplanet
-
 # Android Internship - ApexPlanet Software Pvt. Ltd.
 
 **Intern:** Vinay Verma
