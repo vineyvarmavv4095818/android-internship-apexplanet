@@ -29,21 +29,16 @@ Steps I followed:
 
 ## Projects
 
-### 1. [App 1 Name]
+### 1. [My App1]
 **Description:** A simple grocery list app that lets users add, edit, and delete items. It helps manage a shopping list in one place with an easy-to-use interface.
 
 **Concepts used:** Activity, XML Layout, Button, TextView, Click Listener
 
-**Screenshot:**
-![Grocery App](screenshots/grocery1.png)
-
-### 2. [App 2 Name]
+### 2. [My App2]
 **Description:** A student attendance calculator that takes total classes and attended classes as input, calculates the attendance percentage, and shows whether the student is eligible based on the 75% attendance criteria.
 
 **Concepts used:** [e.g. Activity, Intent, EditText, Toast]
 
-**Screenshot:**
-![App 2](screenshots/app2.png)
 
 ---
 
