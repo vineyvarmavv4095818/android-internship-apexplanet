@@ -1,96 +1,129 @@
-# Android Internship - ApexPlanet Software Pvt. Ltd.
+# Android Internship – ApexPlanet Software Pvt. Ltd.
 
-**Intern:** Vinay Verma
-**Program:** App Development (Android) | 45 Days
-**Offer Letter ID:** APSPL2651859
-**Duration:** 01 December 2026 - 14 January 2027
+**Intern:** Vinay Verma  
+**Program:** Android App Development Internship  
+**Offer Letter ID:** APSPL2651859  
+**Duration:** 01 December 2026 – 14 January 2027
 
 ---
 
 ## Task 1: Onboarding and Environment Setup
 
-This repository contains my work for Task 1 of the ApexPlanet Android App Development Internship.
+This folder contains my completed work for Task 1 of the ApexPlanet Android App Development Internship.
 
-### Environment Setup
+The task focuses on setting up the Android development environment, understanding Android Studio, and building basic Android applications.
 
-- **IDE:** Android Studio ([version])
-- **Language:** [Kotlin / Java]
+## Environment Setup
+
+- **IDE:** Android Studio
+- **Programming Language:** Kotlin / Java
 - **Build Tool:** Gradle
 - **Version Control:** Git and GitHub
-- **Testing Device:** [Android Emulator / Real device name]
+- **Testing Device:** Android Emulator / Physical Android Device
 
-Steps I followed:
-1. Installed Android Studio and the Android SDK
-2. Configured an Android Virtual Device (AVD) for testing
-3. Installed Git and linked it with my GitHub account
-4. Explored the Android Studio interface (Project panel, Layout Editor, Logcat, Gradle, Device Manager)
+### Setup Activities
+
+1. Installed Android Studio and Android SDK.
+2. Configured an Android Virtual Device (AVD).
+3. Installed and configured Git.
+4. Explored Android Studio features, including Project Explorer, Logcat, Gradle and Device Manager.
+5. Created and tested basic Android applications.
 
 ---
 
-## Projects
+## Projects Completed
 
-### 1. [My App1]
-**Description:** A simple grocery list app that lets users add, edit, and delete items. It helps manage a shopping list in one place with an easy-to-use interface.
+### 1. My App1 – Grocery List App
 
-**Concepts used:** Activity, XML Layout, Button, TextView, Click Listener
+A simple grocery list application that allows users to manage their shopping items through an easy-to-use interface.
 
-### 2. [My App2]
-**Description:** A student attendance calculator that takes total classes and attended classes as input, calculates the attendance percentage, and shows whether the student is eligible based on the 75% attendance criteria.
+**Features:**
+- Add grocery items.
+- Edit existing items.
+- Delete items.
+- Manage shopping lists.
 
-**Concepts used:** [e.g. Activity, Intent, EditText, Toast]
+### 2. MyApp2 – Student Attendance Calculator
 
+An Android application that calculates student attendance percentage based on total classes and attended classes.
+
+**Features:**
+- Enter total classes.
+- Enter attended classes.
+- Calculate attendance percentage.
+- Check eligibility based on the 75% attendance criteria.
+
+---
+
+## Screenshots
+
+Application screenshots are available in the `Screenshots` folder.
 
 ---
 
 ## What I Learned
 
-- Basics of Android project structure (manifest, res, java/kotlin folders)
-- How **Activities** work and how they manage a screen
-- Designing screens using **XML layouts**
-- Handling user input with buttons and text fields
-- Navigating between screens using **Intents**
-- Running and debugging apps on an emulator
-- Using Git and GitHub to manage and share code
+- Basics of Android application development.
+- Android Studio project structure.
+- Activities and UI components.
+- Handling user input and button click events.
+- Working with Android layouts.
+- Debugging applications using Logcat.
+- Using Git and GitHub for version control.
 
 ---
 
 ## Repository Structure
 
-```
+```text
 android-internship-apexplanet/
-├── README.md
-├── screenshots/
-├── task1-app1/
-└── task1-app2/
+│
+└── task1/
+    │
+    ├── My App1/
+    │   └── app/
+    │
+    ├── MyApp2/
+    │
+    ├── Screenshots/
+    │
+    └── README.md
 ```
 
 ---
 
-## How to Run a Project
+## How to Run the Projects
 
-1. Clone this repository:
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/vineyvarmavv4095818/android-internship-apexplanet.git
    ```
-   git clone https://github.com/[your-username]/android-internship-apexplanet.git
-   ```
-2. Open Android Studio and select **File > Open**
-3. Choose one of the project folders (e.g. `task1-app1`)
-4. Wait for Gradle sync to finish
-5. Click **Run** to launch on an emulator or connected device
+
+2. Open Android Studio.
+3. Select **File → Open**.
+4. Navigate to the `task1` folder.
+5. Select the desired project (`My App1` or `MyApp2`).
+6. Wait for Gradle Sync to complete.
+7. Run the application using an emulator or connected Android device.
 
 ---
 
-## Next Steps
+## Upcoming Tasks
 
-- Task 2: UI/UX design and implementation
-- Task 3: Backend and API integration
-- Task 4: Advanced features and testing
-- Task 5: Finalization and deployment
+- Task 2: UI/UX Design and Implementation
+- Task 3: Backend and API Integration
+- Task 4: Advanced Features and Testing
+- Task 5: Finalization and Deployment
 
 ---
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/vinayverma007/
-- GitHub: https://github.com/vineyvarmavv4095818
+- **LinkedIn:** https://www.linkedin.com/in/vinayverma007/
+- **GitHub:** https://github.com/vineyvarmavv4095818
 
-*Internship by [ApexPlanet Software Pvt. Ltd.](https://www.apexplanet.in)*
+---
+
+**Internship Organization:** ApexPlanet Software Pvt. Ltd.
+
