@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SkyNow design tokens – LIGHT mode.
+  The same names are redefined in values-night/colors.xml, so every layout,
+  drawable and theme item adapts automatically when the system (or the in-app
+  switch) changes between light and dark.
+-->
+<resources>
+    <!-- Brand -->
+    <color name="primary">#2563EB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#DBEAFE</color>
+    <color name="on_primary_container">#1E3A8A</color>
+    <color name="secondary">#0891B2</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#DBEAFE</color>
+    <color name="on_secondary_container">#1E3A8A</color>
+    <color name="accent">#F59E0B</color>
+
+    <!-- Surfaces -->
+    <color name="background">#F2F6FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_container">#FFFFFF</color>
+    <color name="surface_variant">#E7EEFB</color>
+    <color name="outline">#B9C7E2</color>
+    <color name="outline_variant">#DCE5F5</color>
+
+    <!-- Text -->
+    <color name="text_main">#0F172A</color>
+    <color name="text_secondary">#52607A</color>
+
+    <!-- Hero gradient (headers, login, buttons) -->
+    <color name="gradient_start">#4F46E5</color>
+    <color name="gradient_center">#2563EB</color>
+    <color name="gradient_end">#0891B2</color>
+    <color name="button_start">#4F46E5</color>
+    <color name="button_end">#0E7490</color>
+
+    <!-- Weather-condition gradients -->
+    <color name="weather_sunny_start">#EA580C</color>
+    <color name="weather_sunny_end">#DB2777</color>
+    <color name="weather_cloudy_start">#64748B</color>
+    <color name="weather_cloudy_end">#334155</color>
+    <color name="weather_hazy_start">#B45309</color>
+    <color name="weather_hazy_end">#78716C</color>
+    <color name="weather_humid_start">#0D9488</color>
+    <color name="weather_humid_end">#0369A1</color>
+    <color name="weather_clear_start">#0284C7</color>
+    <color name="weather_clear_end">#4F46E5</color>
+
+    <!-- Translucent whites used on top of gradients -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="glass_fill">#2EFFFFFF</color>
+    <color name="glass_stroke">#59FFFFFF</color>
+    <color name="glass_circle">#1FFFFFFF</color>
+</resources>

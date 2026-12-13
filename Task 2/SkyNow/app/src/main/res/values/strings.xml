@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">SkyNow</string>
+    <string name="app_tagline">Your weather, beautifully simple</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Login</string>
+    <string name="error_email_required">Please enter your email</string>
+    <string name="error_password_required">Please enter your password</string>
+
+    <!-- Home -->
+    <string name="home_title">My Cities</string>
+    <string name="home_subtitle">Weather across your favourite places</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_subtitle">Find the weather in any city</string>
+    <string name="search_hint">Search city</string>
+    <string name="search_empty_title">Search for a city</string>
+    <string name="search_empty_message">Your search results will appear here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Personalise your experience</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_units">Units</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_dark_mode_desc">Easier on the eyes at night</string>
+    <string name="settings_celsius">Temperature in Celsius</string>
+    <string name="settings_celsius_desc">Show temperatures in °C</string>
+
+    <!-- Detail -->
+    <string name="action_back">Back</string>
+</resources>
