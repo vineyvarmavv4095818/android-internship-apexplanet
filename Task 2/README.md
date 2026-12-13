@@ -19,25 +19,6 @@ This task focuses on designing the interface in Figma and implementing it in And
 
 ---
 
-## Design
-
-Wireframes and mockups were created in **Figma**.
-
-- Figma link: `<paste your Figma link here>`
-- Exported designs are available in the [`design/`](design/) folder.
-
-**Color palette**
-
-| Role | Light | Dark |
-|---|---|---|
-| Primary | `#1E88E5` | `#64B5F6` |
-| Background | `#F5F9FF` | `#121212` |
-| Surface | `#FFFFFF` | `#1E1E1E` |
-| Text | `#1A1A1A` | `#FFFFFF` |
-| Accent | `#FFB300` | `#FFCA28` |
-
----
-
 ## Tech Stack
 
 - **Language:** Kotlin
