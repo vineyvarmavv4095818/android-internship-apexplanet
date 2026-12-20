@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SkyNow design tokens – DARK mode (same names as values/colors.xml). -->
+<resources>
+    <!-- Brand -->
+    <color name="primary">#7AA7FF</color>
+    <color name="on_primary">#0B1B3F</color>
+    <color name="primary_container">#1E3A8A</color>
+    <color name="on_primary_container">#DBEAFE</color>
+    <color name="secondary">#22D3EE</color>
+    <color name="on_secondary">#00363F</color>
+    <color name="secondary_container">#25407A</color>
+    <color name="on_secondary_container">#DCE8FF</color>
+    <color name="accent">#FBBF24</color>
+
+    <!-- Surfaces -->
+    <color name="background">#0A101E</color>
+    <color name="surface">#131C2F</color>
+    <color name="surface_container">#111A2C</color>
+    <color name="surface_variant">#1B2842</color>
+    <color name="outline">#3A4C72</color>
+    <color name="outline_variant">#22304D</color>
+
+    <!-- Text -->
+    <color name="text_main">#E8EEFA</color>
+    <color name="text_secondary">#9DABC8</color>
+
+    <!-- Hero gradient: deep indigo -> royal blue -> teal -->
+    <color name="gradient_start">#251F6B</color>
+    <color name="gradient_center">#1D3A9E</color>
+    <color name="gradient_end">#0B7490</color>
+    <color name="button_start">#6D63F5</color>
+    <color name="button_end">#0E8FB0</color>
+
+    <!-- Weather-condition gradients (slightly deeper for dark UI) -->
+    <color name="weather_sunny_start">#C2410C</color>
+    <color name="weather_sunny_end">#BE185D</color>
+    <color name="weather_cloudy_start">#475569</color>
+    <color name="weather_cloudy_end">#1E293B</color>
+    <color name="weather_hazy_start">#92400E</color>
+    <color name="weather_hazy_end">#57534E</color>
+    <color name="weather_humid_start">#0F766E</color>
+    <color name="weather_humid_end">#075985</color>
+    <color name="weather_clear_start">#0369A1</color>
+    <color name="weather_clear_end">#3730A3</color>
+</resources>

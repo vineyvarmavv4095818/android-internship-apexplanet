@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">SkyNow</string>
+    <string name="app_tagline">Your weather, beautifully simple</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Login</string>
+    <string name="error_email_required">Please enter your email</string>
+    <string name="error_password_required">Please enter your password</string>
+
+    <!-- Home -->
+    <string name="home_title">My Cities</string>
+    <string name="home_subtitle">Weather across your favourite places</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_subtitle">Find the weather in any city</string>
+    <string name="search_hint">Search city</string>
+    <string name="search_empty_title">Search for a city</string>
+    <string name="search_empty_message">Your search results will appear here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Personalise your experience</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_units">Units</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_dark_mode_desc">Easier on the eyes at night</string>
+    <string name="settings_celsius">Temperature in Celsius</string>
+    <string name="settings_celsius_desc">Show temperatures in °C</string>
+
+    <!-- Detail -->
+    <string name="action_back">Back</string>
+
+    <!-- Home (Task 3) -->
+    <string name="home_partial_warning">Couldn\'t load %1$d cities. Tap to retry.</string>
+
+    <!-- Search (Task 3) -->
+    <string name="search_no_results_title">No city found</string>
+    <string name="search_no_results_message">Check the spelling or try a nearby city.</string>
+
+    <!-- Detail (Task 3) -->
+    <string name="label_feels_like">Feels like</string>
+    <string name="label_humidity">Humidity</string>
+    <string name="label_wind">Wind</string>
+    <string name="humidity_value">%1$d%%</string>
+    <string name="wind_value">%1$d km/h</string>
+    <string name="forecast_title">5-DAY FORECAST</string>
+    <string name="forecast_error">Couldn\'t load forecast: %1$s\nTap to retry</string>
+    <string name="today">Today</string>
+    <string name="temp_range">%1$s / %2$s</string>
+
+    <!-- Errors (Task 3) -->
+    <string name="error_title">Something went wrong</string>
+    <string name="action_retry">Retry</string>
+    <string name="error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="error_timeout">The server took too long to respond. Please try again.</string>
+    <string name="error_server">The weather server returned an error (code %1$d). Please try again later.</string>
+    <string name="error_parse">We received unexpected data from the server.</string>
+    <string name="error_generic">Something unexpected happened. Please try again.</string>
+</resources>
